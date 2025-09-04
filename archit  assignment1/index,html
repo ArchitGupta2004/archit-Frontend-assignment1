@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Band</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#home">HOME</a>
+    <a href="#band">BAND</a>
+    <a href="#tour">TOUR</a>
+    <a href="#contact">CONTACT</a>
+    <div class="dropdown">
+      <button class="dropbtn">MORE ▾</button>
+      <div class="dropdown-content">
+        <a href="#">Merch</a>
+        <a href="#">Media</a>
+        <a href="#">Extras</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero" id="home">
+    <img src="https://www.w3schools.com/w3images/chicago.jpg" alt="Band performing">
+    <div class="caption">
+      <h3>Chicago</h3>
+      <p>Thank you Chicago – A night we won’t forget.</p>
+    </div>
+  </div>
+
+  <!-- Band Section -->
+  <div class="section" id="band">
+    <h2>THE BAND</h2>
+    <p class="subtitle">We love music</p>
+    <p>
+      We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+      sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+      nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+    <div class="band-members">
+      <div class="member">
+        <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Band Member">
+        <p>Name</p>
+      </div>
+      <div class="member">
+        <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Band Member">
+        <p>Name</p>
+      </div>
+      <div class="member">
+        <img src="https://www.w3schools.com/w3images/bandmember.jpg" alt="Band Member">
+        <p>Name</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tour Section -->
+  <div class="section tour" id="tour">
+    <h2>TOUR DATES</h2>
+    <p class="subtitle">Remember to book your tickets!</p>
+
+    <ul class="tour-list">
+      <li>September <span class="soldout">Sold out</span></li>
+      <li>October <span class="soldout">Sold out</span></li>
+      <li>November <span class="available">3</span></li>
+    </ul>
+
+    <div class="tour-cards">
+      <div class="card">
+        <img src="https://www.w3schools.com/w3images/newyork.jpg" alt="New York">
+        <h3>New York</h3>
+        <p class="date">Fri 27 Nov 2016</p>
+        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button>Buy Tickets</button>
+      </div>
+      <div class="card">
+        <img src="https://www.w3schools.com/w3images/paris.jpg" alt="Paris">
+        <h3>Paris</h3>
+        <p class="date">Sat 28 Nov 2016</p>
+        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button>Buy Tickets</button>
+      </div>
+      <div class="card">
+        <img src="https://www.w3schools.com/w3images/sanfran.jpg" alt="San Francisco">
+        <h3>San Francisco</h3>
+        <p class="date">Sun 29 Nov 2016</p>
+        <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+        <button>Buy Tickets</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
